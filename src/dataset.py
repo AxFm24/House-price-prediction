@@ -21,7 +21,7 @@ class Dataset:
         if frac>0.5:
             df = df.sample(frac=frac, random_state=seed).reset_index(drop=True)
         else:
-            tempdf = df.sample(frac=frac, random_state=seed)
+            tempdf = df.sample(frac=1-frac, random_state=seed)
             df = df.drop(tempdf.index).reset_index(drop=True)
         # The bigger part is used to train the model, and the remainder is for evaluation.
 
