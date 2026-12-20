@@ -17,3 +17,7 @@ runs/*
 .idea/
 .DS_Store
 Thumbs.db
+
+# idea.txt and input.json
+idea.txt
+input.json
