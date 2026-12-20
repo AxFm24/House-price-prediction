@@ -1,4 +1,5 @@
-[English](README.md) | Tiếng Việt
+[![English](https://img.shields.io/badge/lang-English-blue)](README.md)
+[![Tiếng Việt](https://img.shields.io/badge/lang-Ti%E1%BA%BFng%20Vi%E1%BB%87t-red)](README.vi.md)
 
 # Dự đoán giá nhà (Hồi quy tuyến tính tự cài đặt)
 
