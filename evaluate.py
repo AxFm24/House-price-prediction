@@ -11,9 +11,10 @@ RUNS = ROOT / "runs"
 order = 0
 runs = []
 for item in sorted(RUNS.iterdir()):
-    print(f"[{order+1}] {item.name}")
-    runs.append(item.name)
-    order+=1
+    if item.is_dir():
+        print(f"[{order+1}] {item.name}")
+        runs.append(item.name)
+        order += 1
 
 runID = runs[int(input("Type a corresponding number of your selected session: "))-1]
 run_dir = ROOT / "runs" / runID
