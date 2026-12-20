@@ -1,0 +1,7 @@
+{
+    "dataset": "homedata",
+    "seed": 42,
+    "train_frac": 0.8,
+    "lr": 0.01,
+    "epochs": 10000
+}
