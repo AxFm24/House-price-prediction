@@ -1,0 +1,81 @@
+DATASET:
+import
+tạo class:
+    def init():
+        Đọc data
+        sửa TYPE
+        sửa LOCALITY thành BOROUGH
+        quyết định data là train hay test
+        One-hot encode phần input
+        định nghĩa target
+        chuyển input, target thành np.array
+    def len():
+        return len của target
+    def getitem():
+        return input, target
+
+MAIN:
+import
+lưu run ID
+định nghĩa path
+lấy config từ config.json
+tạo dataset
+định nghĩa model, hàm tính loss và optimizer
+loop n lần học cùng 1 dữ liệu:
+    loop qua từng dòng của dữ liệu:
+        định nghĩa input, target
+        lấy output của model
+        dùng output đó để tính loss
+        dùng loss để tiến hành back propagate
+
+        cộng dồn loss lại để sau này có tổng loss
+    tính average loss
+    nếu loss của epoch vừa rồi thấp nhất thì lưu vào
+
+    lưu lại thời gian train cái epoch vừa rồi
+
+lưu model vào models/
+lưu cấu hình train
+
+EVALUATE:
+import
+định nghĩa path
+hỏi người dùng về ID của session train cần đánh giá
+tạo dataset cho evaluation
+định nghĩa model
+loop qua từng dòng của dữ liệu:
+    định nghĩa input, target
+    lấy output của model
+    kiểm tra đúng hay sai
+
+    cộng dồn số lần đúng lại
+
+tính % trả lời đúng
+lưu kết quả đánh giá và in ra màn hình
+
+MODEL:
+import
+định nghĩa Model:
+    định nghĩa tham số
+    định nghĩa cách model dự đoán
+    định nghĩa cách tính loss
+    định nghĩa hàm lan truyền ngược
+    định nghĩa cách lấy thông tin lần train vừa rồi (cho plot.py vẽ biểu đồ)
+
+___________________________________________________________________________
+
+CHẠY THỬ TRÊN DỮ LIỆU NÀY
+
+TÌM DỮ LIỆU MỚI CÓ NHIỀU DÒNG HƠN RỒI
+VIẾT FILE SỬA DỮ LIỆU ĐÓ
+CHẠY THỬ DỮ LIỆU MỚI NÀY
+
+VIẾT README BẰNG CẢ TIẾNG VIỆT LẪN TIẾNG ANH
+PUSH LÊN GITHUB
+
+QUAY VIDEO DEMO
+
+NHỜ CLAUDE GENERATE BÁO CÁO
+ĐỌC LẠI BÁO CÁO:
+    NẾU CHỖ NÀO SAI THÌ NHỜ CLAUDE GENERATE PHẦN SỬA
+
