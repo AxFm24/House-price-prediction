@@ -21,8 +21,8 @@ Pipeline **không phụ thuộc vào một dataset cụ thể**. Mọi thứ ri�
 Đã thử với Python 3.12.
 
 ```bash
-git clone https://github.com/AxFm24/<tên-repo>.git
-cd <tên-repo>
+git clone https://github.com/AxFm24/House-price-prediction.git
+cd House-price-prediction
 pip install -r requirements.txt
 ```
 

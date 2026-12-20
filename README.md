@@ -21,8 +21,8 @@ The pipeline is **dataset-agnostic**. Everything that is specific to a dataset (
 Tested with Python 3.12.
 
 ```bash
-git clone https://github.com/AxFm24/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/AxFm24/House-price-prediction.git
+cd House-price-prediction
 pip install -r requirements.txt
 ```
 
