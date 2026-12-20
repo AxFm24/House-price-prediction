@@ -6,7 +6,7 @@ A house price predictor built with **NumPy only** (no scikit-learn): linear regr
 
 The pipeline is **dataset-agnostic**. Everything that is specific to a dataset (column names, cleaning, categorical columns) lives in one small file, `properties.py`, inside that dataset's folder. Adding a new dataset does not require touching anything in `src/`. It currently ships with two datasets: New York housing listings (`NYHouseDataset`) and King County / Seattle house sales (`homedata`).
 
-![Training loss](assets/train_loss.png)
+![Training loss](![Training loss](runs/20261220055814/train_loss.png))
 
 ## Features
 

@@ -6,7 +6,7 @@ Chương trình dự đoán giá nhà chỉ dùng **NumPy** (không dùng scikit
 
 Pipeline **không phụ thuộc vào một dataset cụ thể**. Mọi thứ riêng của từng dataset (tên cột, cách làm sạch, các cột phân loại) nằm gọn trong một file nhỏ `properties.py` đặt trong thư mục của dataset đó. Thêm dataset mới không cần sửa gì trong `src/`. Hiện có sẵn hai dataset: dữ liệu nhà ở New York (`NYHouseDataset`) và dữ liệu bán nhà ở King County / Seattle (`homedata`).
 
-![Đồ thị loss khi huấn luyện](assets/train_loss.png)
+![Đồ thị loss khi huấn luyện](![Training loss](runs/20261220055814/train_loss.png))
 
 ## Tính năng
 
